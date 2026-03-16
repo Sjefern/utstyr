@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Utstyr</h2>
+
+<ul>
+{% for u in utstyr %}
+    <li>
+        {{ u.navn }} -
+        {% if u.tilgjengelig %}
+            Tilgjengelig
+        {% else %}
+            Utilgjengelig
+        {% endif %}
+    </li>
+{% endfor %}
+</ul>
+
+{% endblock %}

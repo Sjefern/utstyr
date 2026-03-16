@@ -1,0 +1,328 @@
+/* ============================= */
+/* UTSTYRSSYSTEM - STYLING */
+/* ============================= */
+
+/* ============================= */
+/* GENERELL STYLING */
+/* ============================= */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.content-wrapper {
+    flex: 1;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* ============================= */
+/* NAVIGASJON */
+/* ============================= */
+nav {
+    background-color: #2c3e50;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+    font-size: 1em;
+}
+
+nav a:hover {
+    color: #3498db;
+}
+
+/* ============================= */
+/* TITLER */
+/* ============================= */
+h1 {
+    color: #2c3e50;
+    font-size: 2.5em;
+    margin: 20px 0;
+    text-align: center;
+}
+
+h2 {
+    color: #34495e;
+    font-size: 1.8em;
+    margin: 20px 0 15px 0;
+    border-bottom: 2px solid #3498db;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* ============================= */
+/* SKJEMAER */
+/* ============================= */
+form {
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    font-size: 1em;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus,
+select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.5);
+}
+
+button,
+input[type="submit"] {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+button:hover,
+input[type="submit"]:hover {
+    background-color: #2980b9;
+}
+
+/* ============================= */
+/* FEILMELDINGER */
+/* ============================= */
+.error,
+p[style*="color:red"] {
+    color: red;
+    font-size: 0.95em;
+    margin: 5px 0;
+}
+
+/* ============================= */
+/* TABELLER */
+/* ============================= */
+table {
+    width: 100%;
+    max-width: 900px;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #34495e;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+}
+
+table td {
+    border-bottom: 1px solid #ecf0f1;
+    padding: 12px;
+}
+
+table tr:hover {
+    background-color: #f8f9fa;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* ============================= */
+/* LISTER */
+/* ============================= */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px auto;
+    text-align: center;
+}
+
+/* ============================= */
+/* LINJESKILLE */
+/* ============================= */
+hr {
+    border: none;
+    border-top: 2px solid #3498db;
+    margin: 20px auto;
+    max-width: 1200px;
+}
+
+p {
+    text-align: center;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: auto;
+}
+
+footer p {
+    margin: 0;
+    color: white;
+    font-size: 1em;
+}
+
+footer a {
+    color: #3498db;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* ============================= */
+/* RESPONSIV DESIGN */
+/* ============================= */
+@media (max-width: 768px) {
+    .content-wrapper {
+        padding: 10px;
+    }
+
+    .nav-content {
+        padding: 10px 20px;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+    nav a {
+        font-size: 0.9em;
+        display: block;
+        padding: 8px 0;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+    }
+
+    form {
+        max-width: 100%;
+    }
+
+    table {
+        font-size: 0.9em;
+        max-width: 100%;
+    }
+
+    table th,
+    table td {
+        padding: 8px;
+    }
+
+    ul li {
+        margin: 8px 0;
+        padding: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-content {
+        gap: 10px;
+    }
+
+    nav a {
+        font-size: 0.8em;
+        padding: 5px 0;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    h2 {
+        font-size: 1.2em;
+    }
+
+    footer p {
+        font-size: 0.9em;
+    }
+}
+
+    footer p {
+        font-size: 0.9em;
+    }
+}

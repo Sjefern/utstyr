@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Lån utstyr</h2>
+
+<form method="POST">
+    <label>Velg utstyr:</label>
+    <select name="utstyr_id">
+        {% for u in utstyr %}
+            <option value="{{ u.id }}">{{ u.navn }}</option>
+        {% endfor %}
+    </select>
+
+    <br><br>
+
+    <label>Navn:</label>
+    <input type="text" name="navn_laner" required>
+
+    <br><br>
+
+    <label>Antall dager:</label>
+    <input type="number" name="dager" required>
+
+    <br><br>
+
+    <button type="submit">Lån utstyr</button>
+</form>
+
+{% endblock %}

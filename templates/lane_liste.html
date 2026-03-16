@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Låneliste</h2>
+
+<table>
+<tr>
+    <th>Utstyr</th>
+    <th>Lånt av</th>
+    <th>Dato lånt</th>
+    <th>Leveres</th>
+</tr>
+
+{% for l in lan %}
+<tr>
+    <td>{{ l.navn }}</td>
+    <td>{{ l.navn_laner }}</td>
+    <td>{{ l.dato_lant }}</td>
+    <td>{{ l.dato_levering }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}
